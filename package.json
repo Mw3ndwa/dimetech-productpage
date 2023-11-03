@@ -1,0 +1,38 @@
+{
+  "name": "dimetech_group",
+  "version": "1.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next export"
+  },
+  "dependencies": {
+    "@directus/sdk": "10.3.0",
+    "aos": "^2.3.4",
+    "axios": "^0.27.2",
+    "dompurify": "^2.4.3",
+    "fslightbox-react": "^1.6.2-2",
+    "next": "12.2.2",
+    "next-seo": "^6.4.0",
+    "next-superjson": "^0.0.4",
+    "nodemailer": "^6.7.7",
+    "nodemailer-sendgrid-transport": "^0.2.0",
+    "react": "18.2.0",
+    "react-accessible-accordion": "^5.0.0",
+    "react-dom": "18.2.0",
+    "react-query": "^3.39.2",
+    "react-use-downloader": "^1.2.1",
+    "superjson": "^1.12.2",
+    "sweetalert2": "^11.4.23",
+    "sweetalert2-react-content": "^5.0.1",
+    "swiper": "^8.3.0"
+  },
+  "devDependencies": {
+    "eslint": "8.19.0",
+    "eslint-config-next": "12.2.2",
+    "globby": "^11.0.1"
+  }
+}
